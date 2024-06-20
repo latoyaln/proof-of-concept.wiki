@@ -10,6 +10,14 @@ Ook om de sidebar die een dark/light mode kan aandoen (deze toggle verdwijnt tev
 
 Ik heb ook de teams pagina laten zien die statistieken van team members laat zien.
 
+## Doel Presentatie
+
+Het doel is om aan Unc Inc Youssra en Rick de interactie te laten zien. De presentatie wordt gegeven omdat zij begin van de sprint ons de opdracht gaven een dashboard te ontwerpen.
+
+## Inhoud Presentatie
+
+Ik laat het dashboard zien met stats over de medewerkers. 
+
 ## Feedback
 
 Youssra en Rick vonden de interactie leuk. Het ging hun tevens ook meer om het laden / renderen van gegevens. Dus alles wat erbij kwam was extra. 
